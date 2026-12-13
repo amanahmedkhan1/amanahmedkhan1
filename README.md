@@ -100,6 +100,7 @@ const aman = {
 
 | Project | What it does | Stack |
 |---|---|---|
+| [💶 Expense Tracker](https://github.com/amanahmedkhan1/expense-tracker) | Tracks monthly spending in the browser, with charts and CSV export | TypeScript · React |
 | [📦 Webpack with React and TypeScript](https://github.com/amanahmedkhan1/Webpack_with_React_and_Typescript) | Webpack bundle setup for React and TypeScript | TypeScript · React · Webpack |
 | [📊 Angular 7 Application](https://github.com/amanahmedkhan1/angular-v7.0-application) | Single-page application for updating data through a REST API | Angular · TypeScript |
 | [🏨 Search Hotels](https://github.com/amanahmedkhan1/searchHotels) | Search many hotels in one go | JavaScript |
