@@ -9,8 +9,6 @@
 [![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-Profile-F58025?style=flat&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/8285751/aman-ahmed-khan)
 ![Profile Views](https://komarev.com/ghpvc/?username=amanahmedkhan1&color=blueviolet&style=flat)
 
-📞 +49 1520 4991586
-
 </div>
 
 ---
