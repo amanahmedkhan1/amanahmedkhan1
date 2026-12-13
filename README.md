@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi, I'm Aman 👋
-### Full Stack Developer · 11 Years of Experience · Based in Germany 🇩🇪
+### Full-Stack Software Engineer · 11 Years of Experience · Based in Germany 🇩🇪
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aman--ahmed--khan-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aman-ahmed-khan/)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=flat&logo=gmail&logoColor=white)](mailto:amanahmedkhan1@gmail.com)
@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-Full Stack Developer with 11 years of experience and a passion for designing and building web applications. With a strong foundation in front-end and back-end technologies, I am proficient in HTML5, CSS3, JavaScript, TypeScript, React, Node.js, jQuery, PHP, Laravel and WordPress CMS.
+Full-Stack Software Engineer with 11 years of experience and a passion for designing and building web applications. With a strong foundation in front-end and back-end technologies, I am proficient in HTML5, CSS3, JavaScript, TypeScript, React, Node.js, jQuery, PHP, Laravel and WordPress CMS.
 
 I work with web frameworks such as React, Angular, Vue and Laravel, and use tools like Git and AWS to build, test and deploy applications. I have a solid understanding of relational and non-relational databases, including MySQL, MariaDB and PostgreSQL, and can effectively design and manage database schemas.
 
